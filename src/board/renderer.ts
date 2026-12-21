@@ -6,9 +6,9 @@ const DISPLAY_FONT = '"Fraunces Variable", Georgia, serif'
 const SANS_FONT = '"Instrument Sans Variable", system-ui, sans-serif'
 const MONO_FONT = '"DM Mono", monospace'
 
-const INK = '#1d1c19'
-const PAPER = '#f7f1e5'
-const ACCENT = '#bf4a2f'
+const INK = '#16181b'
+const PAPER = '#fbf8f2'
+const ACCENT = '#c02b24'
 
 let grainPattern: CanvasPattern | null = null
 
@@ -52,7 +52,7 @@ function getGrain(ctx: CanvasRenderingContext2D): CanvasPattern | null {
     image.data[index] = value
     image.data[index + 1] = value
     image.data[index + 2] = value
-    image.data[index + 3] = 14
+    image.data[index + 3] = 10
   }
   tileContext.putImageData(image, 0, 0)
   grainPattern = ctx.createPattern(tile, 'repeat')
@@ -81,15 +81,15 @@ function drawBackground(
     viewport.height * 0.5,
     Math.max(viewport.width, viewport.height) * 0.85,
   )
-  gradient.addColorStop(0, '#efe7d8')
-  gradient.addColorStop(1, '#e1d4be')
+  gradient.addColorStop(0, '#f2eee6')
+  gradient.addColorStop(1, '#e1dbd0')
   ctx.fillStyle = gradient
   ctx.fillRect(0, 0, viewport.width, viewport.height)
 
   const grain = getGrain(ctx)
   if (grain) {
     ctx.save()
-    ctx.globalAlpha = 0.45
+    ctx.globalAlpha = 0.35
     ctx.fillStyle = grain
     ctx.fillRect(0, 0, viewport.width, viewport.height)
     ctx.restore()
@@ -102,7 +102,7 @@ function drawBackground(
   const radius = Math.min(1.2, Math.max(0.65, 0.9 * camera.zoom))
 
   ctx.save()
-  ctx.fillStyle = 'rgba(29, 28, 25, 0.13)'
+  ctx.fillStyle = 'rgba(22, 24, 27, 0.12)'
   ctx.beginPath()
   for (let x = offsetX; x < viewport.width; x += spacing) {
     for (let y = offsetY; y < viewport.height; y += spacing) {
@@ -119,11 +119,11 @@ function drawBoardHeading(ctx: CanvasRenderingContext2D, camera: Camera) {
   ctx.translate(camera.x, camera.y)
   ctx.scale(camera.zoom, camera.zoom)
 
-  ctx.fillStyle = ACCENT
+  ctx.fillStyle = 'rgba(22, 24, 27, 0.3)'
   ctx.fillRect(48, 34, 26, 2)
 
   ctx.font = `500 8.5px ${MONO_FONT}`
-  ctx.fillStyle = 'rgba(29, 28, 25, 0.55)'
+  ctx.fillStyle = 'rgba(22, 24, 27, 0.55)'
   ctx.fillText('SPATIAL NARRATIVE BOARD', 48, 56)
 
   ctx.font = `560 39px ${DISPLAY_FONT}`
@@ -131,14 +131,14 @@ function drawBoardHeading(ctx: CanvasRenderingContext2D, camera: Camera) {
   ctx.fillText(BOARD_TITLE, 47, 94)
 
   ctx.font = `400 11px ${SANS_FONT}`
-  ctx.fillStyle = 'rgba(29, 28, 25, 0.62)'
+  ctx.fillStyle = 'rgba(22, 24, 27, 0.62)'
   ctx.fillText(BOARD_SUBTITLE, 48, 112)
 
   ctx.font = `400 8px ${MONO_FONT}`
-  ctx.fillStyle = 'rgba(29, 28, 25, 0.4)'
+  ctx.fillStyle = 'rgba(22, 24, 27, 0.44)'
   ctx.fillText(BOARD_FOOTER.toUpperCase(), 48, 1072)
 
-  ctx.fillStyle = 'rgba(29, 28, 25, 0.28)'
+  ctx.fillStyle = 'rgba(22, 24, 27, 0.3)'
   ctx.beginPath()
   ctx.arc(39, 1069, 2.2, 0, Math.PI * 2)
   ctx.fill()
@@ -209,8 +209,8 @@ function drawConnections(
 ) {
   const byId = new Map(cards.map((card) => [card.id, card]))
   ctx.save()
-  ctx.strokeStyle = 'rgba(29, 28, 25, 0.26)'
-  ctx.fillStyle = 'rgba(29, 28, 25, 0.38)'
+  ctx.strokeStyle = 'rgba(22, 24, 27, 0.26)'
+  ctx.fillStyle = 'rgba(22, 24, 27, 0.38)'
   ctx.lineWidth = 1.15
   ctx.lineCap = 'round'
 
@@ -270,7 +270,7 @@ function drawCardShadow(
 ) {
   const radius = Math.min(7 * zoom, 18)
   ctx.save()
-  ctx.shadowColor = strong ? 'rgba(20, 15, 10, 0.5)' : 'rgba(46, 34, 20, 0.2)'
+  ctx.shadowColor = strong ? 'rgba(22, 24, 27, 0.45)' : 'rgba(22, 24, 27, 0.17)'
   ctx.shadowBlur = (strong ? 44 : 17) * zoom
   ctx.shadowOffsetY = (strong ? 18 : 7) * zoom
   ctx.fillStyle = strong ? 'rgba(0,0,0,0.01)' : PAPER
@@ -342,7 +342,7 @@ function drawStructureOverlay(
   viewport: Viewport,
 ) {
   ctx.save()
-  ctx.fillStyle = 'rgba(18, 17, 15, 0.72)'
+  ctx.fillStyle = 'rgba(18, 20, 23, 0.72)'
   ctx.fillRect(0, 0, viewport.width, viewport.height)
 
   cards.forEach((card, index) => {
@@ -356,7 +356,7 @@ function drawStructureOverlay(
       return
     }
 
-    ctx.strokeStyle = 'rgba(247, 241, 229, 0.72)'
+    ctx.strokeStyle = 'rgba(251, 248, 242, 0.72)'
     ctx.lineWidth = 1
     ctx.setLineDash([5, 5])
     roundRect(
@@ -382,7 +382,7 @@ function drawStructureOverlay(
     const label = card.title
     ctx.font = `500 10px ${SANS_FONT}`
     const labelWidth = ctx.measureText(label).width + 16
-    ctx.fillStyle = 'rgba(18, 17, 15, 0.86)'
+    ctx.fillStyle = 'rgba(18, 20, 23, 0.86)'
     roundRect(ctx, rect.x + 8, rect.y + rect.height - 26, labelWidth, 18, 4)
     ctx.fill()
     ctx.fillStyle = PAPER
@@ -430,7 +430,7 @@ export function renderBoard(options: RenderOptions) {
   if (focusedCard) {
     const element = elements.get(focusedCard.id)
     if (element) {
-      ctx.fillStyle = 'rgba(16, 15, 13, 0.84)'
+      ctx.fillStyle = 'rgba(18, 20, 23, 0.82)'
       ctx.fillRect(0, 0, viewport.width, viewport.height)
       drawCard(ctx, focusedCard, element, camera, true)
     }

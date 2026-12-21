@@ -4,8 +4,8 @@
   background-color: var(--board);
   background-image: radial-gradient(
     circle at 50% -20%,
-    rgba(247, 241, 229, 0.95) 0,
-    rgba(231, 220, 201, 0) 58%
+    rgba(251, 248, 242, 0.95) 0,
+    rgba(232, 226, 215, 0) 58%
   );
   color: var(--ink);
 }
@@ -63,7 +63,7 @@ html.case-study-route body {
   height: 64px;
   padding: 0 var(--cs-gutter);
   border-bottom: 1px solid var(--ink-08);
-  background: rgba(247, 241, 229, 0.97);
+  background: rgba(251, 248, 242, 0.97);
   backdrop-filter: blur(18px) saturate(1.2);
   -webkit-backdrop-filter: blur(18px) saturate(1.2);
 }
@@ -346,9 +346,9 @@ html.case-study-route body {
   z-index: 1;
   width: 124px;
   height: 24px;
-  border: 1px solid rgba(29, 28, 25, 0.08);
-  background: rgba(237, 227, 210, 0.78);
-  box-shadow: 0 1px 2px rgba(46, 34, 20, 0.08);
+  border: 1px solid rgba(22, 24, 27, 0.08);
+  background: rgba(241, 235, 224, 0.78);
+  box-shadow: 0 1px 2px rgba(22, 24, 27, 0.08);
   content: '';
   transform: translateX(-50%) rotate(-1.4deg);
 }
@@ -370,7 +370,7 @@ html.case-study-route body {
 .cs-section__number {
   display: block;
   margin-bottom: 10px;
-  color: var(--accent);
+  color: var(--ink-50);
   font-family: var(--font-mono);
   font-size: 11px;
   letter-spacing: 0.06em;
@@ -435,7 +435,7 @@ html.case-study-route body {
   left: 0;
   width: 8px;
   height: 2px;
-  background: var(--accent);
+  background: var(--ink-25);
   content: '';
 }
 
@@ -460,7 +460,7 @@ html.case-study-route body {
   padding: clamp(18px, 3vw, 28px);
   border: 1px solid var(--ink-15);
   border-radius: 4px;
-  background: rgba(247, 241, 229, 0.55);
+  background: rgba(251, 248, 242, 0.55);
 }
 
 .cs-compare h3 {
@@ -569,7 +569,7 @@ html.case-study-route body {
   border-radius: 4px;
   background: var(--green-deep);
   color: var(--paper);
-  box-shadow: 0 24px 60px -32px rgba(34, 59, 51, 0.72);
+  box-shadow: 0 24px 60px -32px rgba(20, 53, 44, 0.72);
 }
 
 .cs-poster__meta {
@@ -577,7 +577,7 @@ html.case-study-route body {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  color: rgba(247, 241, 229, 0.55);
+  color: rgba(251, 248, 242, 0.55);
   font-family: var(--font-mono);
   font-size: 9px;
   letter-spacing: 0.14em;
@@ -596,7 +596,7 @@ html.case-study-route body {
 
 .cs-poster__copy {
   margin: 0 0 22px;
-  color: rgba(247, 241, 229, 0.72);
+  color: rgba(251, 248, 242, 0.72);
   font-size: 14px;
   line-height: 1.5;
 }
@@ -607,8 +607,8 @@ html.case-study-route body {
   gap: 8px;
   margin: 0;
   padding: 6px 8px;
-  border: 1px solid rgba(247, 241, 229, 0.2);
-  color: rgba(247, 241, 229, 0.82);
+  border: 1px solid rgba(251, 248, 242, 0.2);
+  color: rgba(251, 248, 242, 0.82);
   font-family: var(--font-mono);
   font-size: 8.5px;
   letter-spacing: 0.1em;
@@ -629,7 +629,7 @@ html.case-study-route body {
   height: 5px;
   border-radius: 50%;
   background: var(--accent);
-  box-shadow: 0 0 0 2px rgba(191, 74, 47, 0.28);
+  box-shadow: 0 0 0 2px rgba(192, 43, 36, 0.28);
 }
 
 .cs-poster__button {
@@ -637,7 +637,7 @@ html.case-study-route body {
   align-items: center;
   gap: 8px;
   padding: 10px 12px;
-  border: 1px solid rgba(247, 241, 229, 0.3);
+  border: 1px solid rgba(251, 248, 242, 0.3);
   border-radius: 3px;
   background: transparent;
   color: var(--paper);
@@ -667,10 +667,10 @@ html.case-study-route body {
 .cs-poster__ticks {
   height: 18px;
   margin: 26px -24px -24px;
-  border-top: 1px solid rgba(247, 241, 229, 0.15);
+  border-top: 1px solid rgba(251, 248, 242, 0.15);
   background: repeating-linear-gradient(
     90deg,
-    rgba(247, 241, 229, 0.22) 0 2px,
+    rgba(251, 248, 242, 0.22) 0 2px,
     transparent 2px 14px
   );
 }
@@ -708,7 +708,7 @@ html.case-study-route body {
 .cs-shots__time {
   margin: 0;
   padding-top: 3px;
-  color: var(--accent);
+  color: var(--ink-50);
   font-family: var(--font-mono);
   font-size: 9.5px;
   letter-spacing: 0.04em;
@@ -784,7 +784,7 @@ html.case-study-route body {
 
 .cs-steps__number {
   padding-top: 4px;
-  color: var(--accent);
+  color: var(--ink-50);
   font-family: var(--font-mono);
   font-size: 10px;
 }
@@ -814,7 +814,7 @@ html.case-study-route body {
 
 .cs-code__label {
   margin: 0 0 10px !important;
-  color: rgba(247, 241, 229, 0.5) !important;
+  color: rgba(251, 248, 242, 0.5) !important;
   font-family: var(--font-mono);
   font-size: 9px !important;
   letter-spacing: 0.12em;
@@ -847,7 +847,7 @@ html.case-study-route body {
   padding: 18px;
   border-right: 1px solid var(--ink-15);
   border-bottom: 1px solid var(--ink-15);
-  background: rgba(247, 241, 229, 0.5);
+  background: rgba(251, 248, 242, 0.5);
 }
 
 .cs-stats dt {
@@ -921,7 +921,7 @@ html.case-study-route body {
 
 .cs-next li > span {
   padding-top: 4px;
-  color: var(--accent);
+  color: var(--ink-50);
   font-family: var(--font-mono);
   font-size: 9px;
 }

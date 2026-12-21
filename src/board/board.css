@@ -39,21 +39,21 @@
   background: var(--paper);
   border: 0.075em solid var(--ink);
   border-radius: 0.32em;
-  box-shadow: 0 0.03em 0.05em rgba(46, 34, 20, 0.12);
+  box-shadow: 0 0.03em 0.05em rgba(22, 24, 27, 0.1);
   transition:
     border-color 140ms ease,
     box-shadow 140ms ease;
 }
 
 .card:hover .card__surface {
-  border-color: rgba(29, 28, 25, 0.62);
-  box-shadow: 0 0.08em 0.18em rgba(46, 34, 20, 0.14);
+  border-color: rgba(22, 24, 27, 0.62);
+  box-shadow: 0 0.08em 0.18em rgba(22, 24, 27, 0.13);
 }
 
 .card:focus-visible .card__surface {
   box-shadow:
     0 0 0 0.1em var(--accent),
-    0 0.08em 0.18em rgba(46, 34, 20, 0.14);
+    0 0.08em 0.18em rgba(22, 24, 27, 0.13);
 }
 
 .card[data-selected='true'] .card__surface {
@@ -70,12 +70,12 @@
   transform: translateX(-50%) rotate(-1.6deg);
   background: linear-gradient(
     90deg,
-    rgba(208, 188, 150, 0.5),
-    rgba(230, 213, 180, 0.82) 35%,
-    rgba(221, 201, 165, 0.7) 65%,
-    rgba(208, 188, 150, 0.5)
+    rgba(200, 189, 169, 0.46),
+    rgba(227, 218, 201, 0.8) 35%,
+    rgba(214, 203, 184, 0.68) 65%,
+    rgba(200, 189, 169, 0.46)
   );
-  box-shadow: 0 0.05em 0.08em rgba(46, 34, 20, 0.12);
+  box-shadow: 0 0.05em 0.08em rgba(22, 24, 27, 0.1);
   pointer-events: none;
 }
 
@@ -150,8 +150,7 @@
   width: 0.36em;
   height: 0.36em;
   border-radius: 50%;
-  background: var(--accent);
-  opacity: 0.55;
+  background: var(--ink-25);
 }
 
 .card__title {
@@ -267,20 +266,20 @@
 
 .card--idea .card__kicker,
 .card--idea .card__grip {
-  color: rgba(247, 241, 229, 0.6);
+  color: rgba(251, 248, 242, 0.6);
 }
 
 .card--idea .card__footer {
-  border-top-color: rgba(247, 241, 229, 0.14);
-  color: rgba(247, 241, 229, 0.42);
+  border-top-color: rgba(251, 248, 242, 0.14);
+  color: rgba(251, 248, 242, 0.42);
 }
 
 .card--idea .card__tape {
   background: linear-gradient(
     90deg,
-    rgba(191, 74, 47, 0.35),
-    rgba(232, 164, 142, 0.65) 45%,
-    rgba(191, 74, 47, 0.35)
+    rgba(192, 43, 36, 0.35),
+    rgba(232, 158, 144, 0.62) 45%,
+    rgba(192, 43, 36, 0.35)
   );
 }
 
@@ -289,7 +288,7 @@
   font-size: 0.52em;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: #e8a48e;
+  color: #eba294;
 }
 
 .idea__statement {
@@ -306,7 +305,7 @@
   margin: auto 0 0;
   font-size: 0.74em;
   line-height: 1.4;
-  color: rgba(247, 241, 229, 0.66);
+  color: rgba(251, 248, 242, 0.66);
 }
 
 /* Headlines */
@@ -408,7 +407,7 @@
   padding: 0.75em;
   border-radius: 0.12em;
   background: var(--green-deep);
-  color: #f4ead8;
+  color: #f7f0e3;
 }
 
 .poster__top {
@@ -419,7 +418,7 @@
   font-size: 0.44em;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: rgba(244, 234, 216, 0.65);
+  color: rgba(247, 240, 227, 0.65);
 }
 
 .poster__orb {
@@ -429,19 +428,19 @@
   border-radius: 50%;
   background: radial-gradient(
     circle at 38% 35%,
-    #d86a4c,
+    #dc5846,
     var(--accent) 62%,
-    #9a3521 100%
+    #8f1e18 100%
   );
   box-shadow:
-    0 0 0 0.32em #f4ead8,
-    0 0 0 0.42em rgba(244, 234, 216, 0.22);
+    0 0 0 0.32em #f7f0e3,
+    0 0 0 0.42em rgba(247, 240, 227, 0.22);
 }
 
 .poster__rule {
   height: 0.055em;
   margin: 0.55em 0;
-  background: rgba(244, 234, 216, 0.28);
+  background: rgba(247, 240, 227, 0.28);
 }
 
 .poster__bottom {
@@ -472,7 +471,7 @@
   letter-spacing: 0.1em;
   text-transform: uppercase;
   text-align: center;
-  color: rgba(244, 234, 216, 0.55);
+  color: rgba(247, 240, 227, 0.55);
 }
 
 .poster__caption {
@@ -769,8 +768,8 @@
 
 .card--flat .card__surface {
   box-shadow:
-    0 1px 2px rgba(46, 34, 20, 0.08),
-    0 18px 40px -22px rgba(46, 34, 20, 0.35);
+    0 1px 2px rgba(22, 24, 27, 0.08),
+    0 18px 40px -22px rgba(22, 24, 27, 0.3);
 }
 
 .card--flat .card__tape {

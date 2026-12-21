@@ -1,6 +1,6 @@
 # Design system
 
-Throughline looks like a director's treatment board, not a SaaS dashboard. The visual language is warm paper, ink, one oxide-red accent, and a small amount of cinema green. The interface should feel assembled by a person, while the typography and spacing stay precise.
+Throughline looks like a director's treatment board, not a SaaS dashboard. The visual language is warm paper, deep ink, one cinema-crimson accent, and a small amount of bottle green. The interface should feel assembled by a person, while the typography and spacing stay precise.
 
 ## Intent
 
@@ -12,20 +12,21 @@ Throughline looks like a director's treatment board, not a SaaS dashboard. The v
 
 ## Palette
 
-| Token            | Value                     | Use                                                   |
-| ---------------- | ------------------------- | ----------------------------------------------------- |
-| `--ink`          | `#1d1c19`                 | Primary text, dark card surface, primary button       |
-| `--paper`        | `#f7f1e5`                 | Card surface, light text on ink                       |
-| `--paper-deep`   | `#ede3d2`                 | Secondary paper tone                                  |
-| `--board`        | `#e7dcc9`                 | Page background, flat view base                       |
-| `--accent`       | `#bf4a2f`                 | Selection, lead headline, stamp, primary action hover |
-| `--accent-soft`  | `rgba(191, 74, 47, 0.12)` | Chosen headline row, focus glow                       |
-| `--green`        | `#2f5a4c`                 | Approved state, low risk, success                     |
-| `--green-deep`   | `#223b33`                 | Poster surface                                        |
-| `--amber`        | `#b9812f`                 | Medium risk                                           |
-| Ink alpha tokens | `--ink-80` to `--ink-08`  | Borders, muted labels, dividers                       |
+| Token             | Value                    | Use                                                   |
+| ----------------- | ------------------------ | ----------------------------------------------------- |
+| `--ink`           | `#16181b`                | Primary text, dark card surface, primary button       |
+| `--paper`         | `#fbf8f2`                | Card surface, light text on ink                       |
+| `--paper-deep`    | `#f1ebe0`                | Secondary paper tone                                  |
+| `--board`         | `#e8e2d7`                | Page background, flat view base                       |
+| `--accent`        | `#c02b24`                | Selection, lead headline, stamp, primary action hover |
+| `--accent-strong` | `#a5231c`                | Pressed and hovered accent controls                   |
+| `--accent-soft`   | `rgba(192, 43, 36, 0.1)` | Chosen headline row, focus glow                       |
+| `--green`         | `#1f4b3d`                | Approved state, low risk, success                     |
+| `--green-deep`    | `#14352c`                | Poster surface                                        |
+| `--amber`         | `#b7791f`                | Medium risk                                           |
+| Ink alpha tokens  | `--ink-80` to `--ink-08` | Borders, muted labels, dividers                       |
 
-The canvas background adds a radial warm gradient, a low-alpha grain tile, and a dot grid. The grain is generated once and reused. The grid is drawn in screen space and scales with the camera.
+The canvas background adds a radial warm gradient, a low-alpha grain tile, and a dot grid. The grain is generated once and reused. The grid is drawn in screen space and scales with the camera. Shadows use the ink color, not brown, so they read as neutral depth. Reserve the accent for selection, actions, and one signature moment per card; decorative rules and indices stay in ink tones.
 
 ## Typography
 

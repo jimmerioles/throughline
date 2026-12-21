@@ -1,21 +1,22 @@
 :root {
-  --ink: #1d1c19;
-  --ink-80: rgba(29, 28, 25, 0.82);
-  --ink-60: rgba(29, 28, 25, 0.6);
-  --ink-50: rgba(29, 28, 25, 0.5);
-  --ink-40: rgba(29, 28, 25, 0.4);
-  --ink-30: rgba(29, 28, 25, 0.3);
-  --ink-25: rgba(29, 28, 25, 0.25);
-  --ink-15: rgba(29, 28, 25, 0.15);
-  --ink-08: rgba(29, 28, 25, 0.08);
-  --paper: #f7f1e5;
-  --paper-deep: #ede3d2;
-  --board: #e7dcc9;
-  --accent: #bf4a2f;
-  --accent-soft: rgba(191, 74, 47, 0.12);
-  --green: #2f5a4c;
-  --green-deep: #223b33;
-  --amber: #b9812f;
+  --ink: #16181b;
+  --ink-80: rgba(22, 24, 27, 0.82);
+  --ink-60: rgba(22, 24, 27, 0.62);
+  --ink-50: rgba(22, 24, 27, 0.54);
+  --ink-40: rgba(22, 24, 27, 0.44);
+  --ink-30: rgba(22, 24, 27, 0.3);
+  --ink-25: rgba(22, 24, 27, 0.25);
+  --ink-15: rgba(22, 24, 27, 0.15);
+  --ink-08: rgba(22, 24, 27, 0.08);
+  --paper: #fbf8f2;
+  --paper-deep: #f1ebe0;
+  --board: #e8e2d7;
+  --accent: #c02b24;
+  --accent-strong: #a5231c;
+  --accent-soft: rgba(192, 43, 36, 0.1);
+  --green: #1f4b3d;
+  --green-deep: #14352c;
+  --amber: #b7791f;
   --font-display: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
   --font-sans: 'Instrument Sans Variable', system-ui, -apple-system, sans-serif;
   --font-mono: 'DM Mono', ui-monospace, 'SFMono-Regular', monospace;
@@ -95,7 +96,7 @@ a {
   inset: 0;
   z-index: 15;
   pointer-events: none;
-  box-shadow: inset 0 0 180px rgba(61, 43, 24, 0.13);
+  box-shadow: inset 0 0 180px rgba(22, 24, 27, 0.1);
 }
 
 .sr-only {
