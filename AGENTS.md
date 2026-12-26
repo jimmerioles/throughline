@@ -54,18 +54,18 @@ If the canvas is blank, clicks land in the wrong place, or text looks soft, read
 
 ## Editing map
 
-| Area                                                 | Files                                               |
-| ---------------------------------------------------- | --------------------------------------------------- |
-| Board copy, positions, connectors, present narration | `src/board/data.ts`                                 |
-| Card markup and interactive controls                 | `src/board/Card.tsx`                                |
-| Card and canvas CSS                                  | `src/board/board.css`, `src/App.css`                |
-| Canvas painting and overlays                         | `src/board/renderer.ts`                             |
-| Camera math                                          | `src/board/camera.ts`                               |
-| Pointer input, paint loop, render scale              | `src/board/BoardCanvas.tsx`                         |
-| App state, modes, keyboard, export, fallback         | `src/App.tsx`                                       |
-| Hash routing and the case study                      | `src/Root.tsx`, `src/routing.ts`, `src/case-study/` |
-| Design tokens and base styles                        | `src/index.css`                                     |
-| Tests                                                | `src/**/*.test.ts`, `src/**/*.test.tsx`             |
+| Area                                                 | Files                                                                 |
+| ---------------------------------------------------- | --------------------------------------------------------------------- |
+| Board copy, positions, connectors, present narration | `src/board/data.ts`                                                   |
+| Card markup and interactive controls                 | `src/board/Card.tsx`                                                  |
+| Card and canvas CSS                                  | `src/board/board.css`, `src/App.css`                                  |
+| Canvas painting and overlays                         | `src/board/renderer.ts`                                               |
+| Camera math                                          | `src/board/camera.ts`                                                 |
+| Pointer input, paint loop, render scale              | `src/board/BoardCanvas.tsx`                                           |
+| App state, modes, keyboard, export, fallback         | `src/App.tsx`                                                         |
+| Case study page and its URL                          | `case-study/index.html`, `src/case-study-page.tsx`, `src/case-study/` |
+| Design tokens and base styles                        | `src/index.css`                                                       |
+| Tests                                                | `src/**/*.test.ts`, `src/**/*.test.tsx`                               |
 
 All visible copy for The Lumen lives in `src/board/data.ts`. Change it there, not inside the renderer.
 

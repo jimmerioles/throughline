@@ -129,8 +129,9 @@ Pass condition: no blank canvas, no console errors, all cards readable.
 
 ## Case study
 
-- [ ] The Case study link in the demo top bar opens `#/case-study`.
-- [ ] Opening `#/case-study` directly, then reloading, keeps the case study.
+- [ ] The Case study link in the demo top bar opens `/case-study/`.
+- [ ] Opening `/case-study/` directly, then reloading, keeps the case study.
+- [ ] Opening the legacy `#/case-study` hash redirects to `/case-study/`.
 - [ ] Empty hash and `#/` both show the board.
 - [ ] The case study page has one `h1`, a skip link, and visible focus.
 - [ ] The case study renders as normal DOM with no canvas element.

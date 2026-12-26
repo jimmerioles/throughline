@@ -41,21 +41,20 @@ src/
 
 `Root.tsx` chooses between the board and the case study. `App.tsx` owns product state: cards, editable content, selection, mode, presentation step, structure visibility, zoom label, and fallback selection. `BoardCanvas.tsx` owns the camera and the render loop. `Card.tsx` is the only place that knows what each card looks like.
 
-## Routing and the case study
+## Pages and the case study
 
-The site has two hash routes and no router dependency.
+The site builds two HTML pages and has no router dependency.
 
-| Hash           | View                           |
-| -------------- | ------------------------------ |
-| empty or `#/`  | The Lumen board                |
-| `#/case-study` | The public case study          |
-| anything else  | The board, as the safe default |
+| Page           | View                  |
+| -------------- | --------------------- |
+| `/`            | The Lumen board       |
+| `/case-study/` | The public case study |
 
-Hash routing was chosen because the build uses `base: './'` and deploys to GitHub Pages. The route never touches the path, so the same build works at a domain root, a repository subpath, or a local preview. There is no server rewrite to configure.
+The build uses `base: './'` and multi-page `rollupOptions.input` entries for `index.html` and `case-study/index.html`, so it still works from a domain root, a repository subpath, or a local preview with no server rewrite.
 
-`Root` updates `document.title` and renders the matching view. Entering the case study moves focus to its `main` landmark. The case study is normal DOM: it does not call the canvas API and it does not import the board. It shares the tokens and fonts only.
+`src/Root.tsx` mounts the board on the index page. `src/case-study-page.tsx` mounts `CaseStudy` directly on the case study page, sets the document title, and moves focus to its `main` landmark. The case study is normal DOM: it does not call the canvas API and it does not import the board. It shares the tokens and fonts only. The board's case study link points to `case-study/`, the case study links back to `../`, and the legacy `#/case-study` hash redirects to the real page.
 
-Returning to the board mounts `App` again. That is deliberate: `App` loads the saved board from localStorage, and `BoardCanvas` fits the camera on mount. The route change is infrequent, so a fresh board is more predictable than preserving a camera that was left behind.
+Returning to the board loads the board page fresh. That is deliberate: `App` loads the saved board from localStorage, and `BoardCanvas` fits the camera on mount. The navigation is infrequent, so a fresh board is more predictable than preserving a camera that was left behind.
 
 The case study uses optimized WebP copies of the screenshots in `docs/`. The PNG originals stay in `docs/` for the README and documentation.
 

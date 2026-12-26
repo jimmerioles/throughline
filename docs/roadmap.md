@@ -16,9 +16,9 @@ Shipped 2026-11-20.
 
 ## Case study
 
-Shipped 2026-11-20. The page is deployed at [jimmerioles.github.io/throughline/#/case-study](https://jimmerioles.github.io/throughline/#/case-study). The recording is the remaining release task.
+Shipped 2026-11-20. The page is deployed at [jimmerioles.com/throughline/case-study/](https://jimmerioles.com/throughline/case-study/). The recording is the remaining release task.
 
-- A public case study at `#/case-study` with the problem, an html2canvas comparison, the architecture, performance notes, accessibility notes, limitations, and next steps.
+- A public case study at `/case-study/` with the problem, an html2canvas comparison, the architecture, performance notes, accessibility notes, limitations, and next steps.
 - Hash routing for the board and the case study, with no router dependency.
 - A 60-second walkthrough script with a 15-second cut and recording notes in [demo-script.md](demo-script.md).
 - A poster that points to the shot list and states that the recording is pending.

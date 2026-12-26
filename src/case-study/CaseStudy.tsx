@@ -245,7 +245,7 @@ export function CaseStudy() {
       </a>
 
       <header className="cs-topbar" aria-label="Case study">
-        <a className="cs-brand" href="#/" aria-label="Throughline home">
+        <a className="cs-brand" href="../" aria-label="Throughline home">
           <span className="cs-brand__mark">
             <CaseStudyMark />
           </span>
@@ -253,7 +253,7 @@ export function CaseStudy() {
           <span className="cs-brand__divider" aria-hidden="true" />
           <span className="cs-brand__section">Case study</span>
         </a>
-        <a className="cs-back" href="#/">
+        <a className="cs-back" href="../">
           <IconArrowLeft />
           <span>Back to the board</span>
         </a>
@@ -281,7 +281,7 @@ export function CaseStudy() {
 
               <div className="cs-hero__bottom">
                 <div className="cs-actions">
-                  <a className="cs-button cs-button--primary" href="#/">
+                  <a className="cs-button cs-button--primary" href="../">
                     <span>Open the board</span>
                     <IconArrowUpRight />
                   </a>
@@ -752,7 +752,7 @@ ctx.drawElementImage(card, x, y, width, height)`}</code>
             </p>
           </div>
           <div className="cs-footer__links">
-            <a className="cs-back" href="#/">
+            <a className="cs-back" href="../">
               <IconArrowLeft />
               <span>Back to the board</span>
             </a>
